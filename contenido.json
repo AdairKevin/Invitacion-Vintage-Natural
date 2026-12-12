@@ -132,6 +132,11 @@
     "regalosTitulo": "Mesa de regalos",
     "regalosTexto": "Tu presencia es el mejor regalo, pero si deseas acompañarla con un detalle, será muy apreciado."
   },
+  "boletos": {
+    "evento": "DEMO",
+    "titulo": "Tu pase",
+    "reservado": "Reservado para"
+  },
   "confirmacion": {
     "frase": "Los mejores momentos de la vida <br> merecen ser compartidos",
     "agradecimiento": "¡Gracias por acompañarnos!",
