@@ -1,14 +1,14 @@
 {
   "_instrucciones": "Aquí se cambian TODOS los textos, fotos, links y datos de la invitación. Cambia solo lo que está a la derecha de los dos puntos. Los textos aceptan <br /> para saltos de línea. Para ocultar un grupo agrega \"mostrar\": false dentro de él solo si la plantilla lo permite. La fecha de evento.inicio (AAAA-MM-DDTHH:MM) la usan la cuenta regresiva y el calendario.",
   "pagina": {
-    "titulo": "Invitacion Vintage Natural"
+    "titulo": "Mis XV Valentina · Vintage"
   },
   "evento": {
-    "inicio": "2026-06-25T17:00",
+    "inicio": "2027-03-20T17:00",
     "duracionHoras": 6,
-    "tituloCalendario": "XV Nyah Juarez",
-    "detallesCalendario": "Celebración de XV años de Nyah Juarez",
-    "lugarCalendario": "Parroquia de Nuestra Señora de Juquila"
+    "tituloCalendario": "XV Valentina Ríos",
+    "detallesCalendario": "Celebración de XV años de Valentina Ríos",
+    "lugarCalendario": "Parroquia de San José"
   },
   "portada": {
     "foto": "./assets/img/portada.jpg",
@@ -16,8 +16,8 @@
   },
   "titulo": {
     "evento": "Mis XV",
-    "nombre": "Nyah Juarez",
-    "frase": "Lorem, ipsum dolor sit amet consectetur adipisicing elit. Beatae, iure!"
+    "nombre": "Valentina Ríos",
+    "frase": "Hay días que florecen para siempre, y me encantará que el mío lo vivas conmigo."
   },
   "musica": {
     "cancion": "Mi Canción",
@@ -25,26 +25,26 @@
     "archivo": "./assets/music/Carlos Rivera - Te Esperaba (LetraLyrics).mp3"
   },
   "invitacion": {
-    "nombre": "Nyah Juarez",
+    "nombre": "Valentina Ríos",
     "frase": "Con amor, la bendición de Dios y el apoyo de mi familia, celebro este momento especial contigo.",
     "familia": [
       {
         "titulo": "Mis Padres",
-        "nombre1": "Arturo Vázquez Rios",
-        "nombre2": "Patricia Rojas Arredondo"
+        "nombre1": "Mariana Ortega Salas",
+        "nombre2": "Ricardo Ríos Montiel"
       },
       {
         "titulo": "Mis Padrinos",
-        "nombre1": "Roberto Vázquez Rivera",
-        "nombre2": "Clara Elizabeth Campos Trejo"
+        "nombre1": "Isabel Ruiz Navarro",
+        "nombre2": "Fernando Solís Prado"
       }
     ],
     "separador": "./assets/img/separador.png",
     "separadorAlt": "rings",
     "fraseFecha": "Estamos a pocos momentos de celebrar juntos esta gran alegría.",
     "dia": "SÁBADO",
-    "mes": "JUN",
-    "diaNumero": "25",
+    "mes": "MAR",
+    "diaNumero": "20",
     "hora": "17:00",
     "dias": "Días",
     "horas": "Horas",
@@ -82,21 +82,21 @@
         "descripcion": "Daremos inicio a este día especial con la bendición de Dios."
       },
       {
-        "icono": "./assets/icons/mesa.svg",
+        "icono": "./assets/icons/copa.png",
         "iconoAlt": "recepcion",
         "hora": "07:00 PM",
         "actividad": "Recepción",
         "descripcion": "Recibiremos a nuestros invitados para compartir juntos este momento."
       },
       {
-        "icono": "./assets/icons/cake.svg",
+        "icono": "./assets/icons/icons8-wine-96.png",
         "iconoAlt": "pastel",
         "hora": "09:00 PM",
         "actividad": "Momento Especial",
         "descripcion": "Compartiremos una celebración llena de alegría y recuerdos."
       },
       {
-        "icono": "./assets/icons/music.svg",
+        "icono": "./assets/icons/bola.png",
         "iconoAlt": "baile",
         "hora": "10:00 PM",
         "actividad": "Fiesta",
@@ -108,7 +108,7 @@
     "icono": "./assets/icons/church.svg",
     "iconoAlt": "church",
     "titulo": "Ceremonia",
-    "lugar": "Parroquia de Nuestra Señora de Juquila, Mochica entre Acoma, Americas ll",
+    "lugar": "Parroquia de San José, Av. de la Paz 100, Col. Centro",
     "mapa": "#",
     "boton": "VER UBICACIÓN"
   },
@@ -116,7 +116,7 @@
     "icono": "./assets/icons/bola.png",
     "iconoAlt": "disco",
     "titulo": "Fiesta",
-    "lugar": "poniente 6a manzana 21 lote 13 Colonia Alfredo baranda",
+    "lugar": "Jardín Los Olivos, Calle de los Olivos 25, Col. Jardines",
     "mapa": "#",
     "boton": "VER UBICACIÓN"
   },
@@ -144,9 +144,14 @@
     "boton": "Confirmar asistencia"
   },
   "footer": {
-    "texto": "Design by",
-    "link": "https://www.facebook.com/profile.php?id=61568997140138",
-    "marca": "Mirai",
-    "anio": "@2025"
+    "texto": "Invitación diseñada por",
+    "marca": "Mirai Contenido Digital",
+    "frase": "El futuro conecta.",
+    "whatsapp": "https://wa.me/525582932796?text=%C2%A1Hola%2C%20Mirai!%20Vi%20una%20invitaci%C3%B3n%20del%20modelo%20Vintage%20y%20me%20gustar%C3%ADa%20una%20as%C3%AD.",
+    "whatsappTexto": "Quiero una invitación así",
+    "instagram": "https://www.instagram.com/mirai.cdigital/",
+    "facebook": "https://www.facebook.com/profile.php?id=61568997140138",
+    "tiktok": "https://www.tiktok.com/@mirai_contenidodigital",
+    "anio": "© 2026"
   }
 }

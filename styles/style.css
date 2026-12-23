@@ -516,12 +516,8 @@
 footer {
   background-color: var(--bg-section-dark);
   color: white;
-  padding: 1rem;
-  text-align: center;
-}
-
-footer a {
-  color: var(--bg-color-4);
+  --pie-titulo: var(--font-subtitulos);
+  --pie-acento: var(--bg-color-4);
 }
 
 /* -----------------------
