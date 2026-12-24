@@ -1,0 +1,79 @@
+/* MEJORAS: se carga al final y solo afina el diseño (lectura, toque y movimiento). */
+a,
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+button:active,
+.place-btn:active {
+  scale: 0.97;
+}
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+button:has(> a) {
+  position: relative;
+}
+button > a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+:root {
+  --img-overlay-stain-1: none;
+  --img-overlay-stain-2: none;
+  --terracota: #8a5426;
+}
+.titulo h1 {
+  color: #857a63;
+}
+.titulo h2, .frase {
+  margin-top: 2px;
+}
+.music-card {
+  background: #7d725c;
+}
+.artist-name {
+  opacity: 1;
+}
+.info-primary h1 {
+  font-family: var(--font-subtitulos);
+}
+.info-primary h1, .info-content b, .date-box h2, .date-box ul li:nth-child(2), .section-message b, .cronograma-title h2, .timeline-content span, .calendar-header span, .calendar-header h2, .week span {
+  color: var(--terracota);
+}
+.date-box ul.center {
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+.date-time .time_number, .time_txt {
+  color: #2f1c0c;
+}
+.timeline-icon {
+  background: #7d725c;
+}
+.calendar-box .active {
+  color: #2f1c0c;
+}
+.timeline-icon img {
+  filter: brightness(0) invert(1);
+}
+.content {
+  overflow-x: clip;
+}
+.place-btn, .confirmar {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}

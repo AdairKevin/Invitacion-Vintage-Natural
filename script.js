@@ -32,8 +32,7 @@ let countDown = new Date(DATOS.evento.inicio).getTime(),
     document.getElementById("minutos").innerText = minutos;
     document.getElementById("segundos").innerText = segundos;
 
-    console.log(dias, horas, minutos, segundos);
-  }, second);
+    }, second);
 
 if (segundos == 0) {
   ((document.getElementById("dias").innerText = "00"),

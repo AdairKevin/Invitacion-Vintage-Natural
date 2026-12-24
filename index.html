@@ -10,7 +10,8 @@
     <link rel="stylesheet" href="./styles/style.css">
     <link rel="stylesheet" href="./styles/pie-mirai.css">
     <link rel="stylesheet" href="./styles/variables.css">
-  </head>
+  <link rel="stylesheet" href="./styles/mejoras.css">
+</head>
   <body class="center">
     <!-- Todos los textos, fotos y links se editan en contenido.json; aquí solo van variables -->
     <template id="plantilla">
@@ -35,7 +36,7 @@
           <div class="song-title">{{musica.cancion}}</div>
           <div class="artist-name">{{musica.artista}}</div>
 
-          <button class="play-button" id="playPauseBtn">▶</button>
+          <button class="play-button" id="playPauseBtn" aria-label="Reproducir o pausar la música">▶</button>
 
           <div class="progress-container">
             <div class="progress" id="progressBar"></div>
@@ -229,7 +230,7 @@
           <p>{{confirmacion.frase}}</p>
           <b>{{confirmacion.agradecimiento}}</b>
           <button class="confirmar" data-confirma-whatsapp>
-            <a href="{{confirmacion.link}}">{{confirmacion.boton}}</a>
+            <a href="{{confirmacion.link}}" target="_blank" rel="noopener">{{confirmacion.boton}}</a>
           </button>
         </div>
       </section>
@@ -251,7 +252,8 @@
       {{/footer}}
     </div>
 
-      <script src="script.js"></script>
+      <script src="mejoras.js"></script>
+    <script src="script.js"></script>
       {{#boletos}}<script src="boletos.js"></script>{{/boletos}}
     </template>
 

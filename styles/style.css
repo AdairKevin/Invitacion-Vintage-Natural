@@ -90,8 +90,10 @@
   transition: background 0.3s;
 }
 
+@media (hover: hover) {
 .play-button:hover {
   background: #e6e6e6;
+}
 }
 
 .progress-container {
@@ -384,7 +386,7 @@
   width: 100%;
   min-height: 600px;
   position: relative;
-  background-image: url(../assets/img/papelQuemado.png);
+  background-image: url(../assets/img/papelQuemado.webp);
   background-position: center;
   background-repeat: no-repeat;
   background-size: cover;

@@ -20,8 +20,8 @@
     "frase": "Hay días que florecen para siempre, y me encantará que el mío lo vivas conmigo."
   },
   "musica": {
-    "cancion": "Mi Canción",
-    "artista": "Artista Especial",
+    "cancion": "Te esperaba",
+    "artista": "Carlos Rivera",
     "archivo": "./assets/music/Carlos Rivera - Te Esperaba (LetraLyrics).mp3"
   },
   "invitacion": {
@@ -39,7 +39,7 @@
         "nombre2": "Fernando Solís Prado"
       }
     ],
-    "separador": "./assets/img/separador.png",
+    "separador": "./assets/img/separador.webp",
     "separadorAlt": "rings",
     "fraseFecha": "Estamos a pocos momentos de celebrar juntos esta gran alegría.",
     "dia": "SÁBADO",
@@ -82,7 +82,7 @@
         "descripcion": "Daremos inicio a este día especial con la bendición de Dios."
       },
       {
-        "icono": "./assets/icons/copa.png",
+        "icono": "./assets/icons/copa.webp",
         "iconoAlt": "recepcion",
         "hora": "07:00 PM",
         "actividad": "Recepción",
@@ -96,7 +96,7 @@
         "descripcion": "Compartiremos una celebración llena de alegría y recuerdos."
       },
       {
-        "icono": "./assets/icons/bola.png",
+        "icono": "./assets/icons/bola.webp",
         "iconoAlt": "baile",
         "hora": "10:00 PM",
         "actividad": "Fiesta",
@@ -109,15 +109,15 @@
     "iconoAlt": "church",
     "titulo": "Ceremonia",
     "lugar": "Parroquia de San José, Av. de la Paz 100, Col. Centro",
-    "mapa": "#",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Parroquia%20de%20San%20Jos%C3%A9%2C%20Av.%20de%20la%20Paz%20100",
     "boton": "VER UBICACIÓN"
   },
   "recepcion": {
-    "icono": "./assets/icons/bola.png",
+    "icono": "./assets/icons/bola.webp",
     "iconoAlt": "disco",
     "titulo": "Fiesta",
     "lugar": "Jardín Los Olivos, Calle de los Olivos 25, Col. Jardines",
-    "mapa": "#",
+    "mapa": "https://www.google.com/maps/search/?api=1&query=Jard%C3%ADn%20Los%20Olivos%2C%20Calle%20de%20los%20Olivos%2025",
     "boton": "VER UBICACIÓN"
   },
   "infoAdicional": {
@@ -125,7 +125,7 @@
     "iconoVestimentaAlt": "clothes",
     "vestimentaTitulo": "Vestimenta",
     "vestimentaTexto": "La vestimenta es libre, ¡ven con lo que más te guste! Solo recuerda traer un cambio de ropa extra y todas las ganas para divertirte al máximo.",
-    "separador": "./assets/img/separador.png",
+    "separador": "./assets/img/separador.webp",
     "separadorAlt": "separator",
     "iconoRegalos": "./assets/icons/envelope.svg",
     "iconoRegalosAlt": "envelope",
@@ -140,7 +140,7 @@
   "confirmacion": {
     "frase": "Los mejores momentos de la vida <br> merecen ser compartidos",
     "agradecimiento": "¡Gracias por acompañarnos!",
-    "link": "#",
+    "link": "https://wa.me/?text=%C2%A1Hola%21%20Confirmo%20mi%20asistencia%20a%20los%20XV%20a%C3%B1os%20de%20Valentina.",
     "boton": "Confirmar asistencia"
   },
   "footer": {
